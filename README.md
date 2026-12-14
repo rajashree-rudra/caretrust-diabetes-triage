@@ -1,10 +1,8 @@
-\# D. CareTrust
+# D. CareTrust
 
 **Reliable triage for diabetes risk prediction with calibration, subgroup guarantees and single-deployment certification**
 
 Rajashree Rudra · Department of CSE, East Delta University
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1D3oRzM_pwWUkYiLh-KbD3fBoV4Gt83DT?usp=sharing)
 
 ---
 
@@ -60,12 +58,12 @@ D. CareTrust turns a calibrated risk model into a triage system that sends each 
 ## Repository structure
 
 ```
-caretrust.py              # triage, certification and audit library
+caretrust.py          # triage, certification and audit library
 requirements.txt
 paper/
-  main.tex                # IEEE conference paper (IEEEtran)
+  main.tex            # IEEE conference paper (IEEEtran)
   CareTrust_paper.pdf
-  *.png                   # figures used in the paper
+  *.png               # figures used in the paper
 ```
 
 ## Using the library
